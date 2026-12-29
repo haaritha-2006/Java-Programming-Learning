@@ -1,0 +1,9 @@
+poly=many
+morph=forms
+
+                       2 types
+                         |
+        |                            |
+compile time polymorphism/       Run time polymorphism/
+methodoverloading/               method overriding/
+static binding                   dynamic method dispatch 

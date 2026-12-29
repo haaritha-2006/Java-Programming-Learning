@@ -1,0 +1,57 @@
+package DAY8;
+
+/*
+              EXCEPTIONS
+                   │
+          ┌────────┴────────┐
+          ↓                 ↓
+      UNCHECKED          CHECKED
+          │                 │
+          ↓                 ↓
+   Runtime problem    Compiler checks
+          │                 │
+          ↓                 ↓
+   Java doesn't       Must HANDLE
+   force handling     or DECLARE(with try-catch/throws)
+          │                 │
+          ↓                 ↓
+ ArithmeticException   IOException
+ ArrayIndex...         SQLException
+ NullPointer...        ...
+*/
+
+UNCHECKED:-error Runtime
+package DAY8;
+
+public class UncheckedExample {
+    public static void main(String[] args) {
+
+        int a = 10;
+        int b = 0;
+
+        int result = a / b;
+
+        System.out.println(result);
+    }
+}
+
+
+CHECKED:-compile time
+package DAY8;
+
+public class CheckedExample {
+
+    static void test() throws Exception {
+        throw new Exception("Something went wrong");
+    }
+
+    public static void main(String[] args) {
+
+        try {
+            test();
+        }
+        catch (Exception e) {
+            System.out.println(e.getMessage());
+        }
+    }
+}
