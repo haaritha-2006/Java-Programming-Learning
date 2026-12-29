@@ -8,7 +8,7 @@ I'm documenting my journey of learning Java, strengthening my programming fundam
 
 My focus is not just on understanding concepts, but also on implementing them independently and improving my problem-solving ability.
 
-
+---
 
 ## 👨‍💻 About This Repository
 
@@ -21,6 +21,35 @@ This repository serves as a record of my Java learning journey. It includes:
 - SQL and JDBC fundamentals
 - Practical coding exercises
 - Learning progress and upcoming goals
+
+## 📊 Learning Statistics
+
+| Metric | Achievement |
+|---|---:|
+| Total Learning Entries | 50 |
+| Completed Entries | 50 |
+| Average Learning Rating | 8.82 / 10 |
+| Homework Completed | 49 / 50 |
+| Learning Period | Sep 2025 – Feb 2026 |
+
+## 📈 Monthly Learning Activity
+
+```mermaid
+xychart-beta
+    title "Monthly Learning Entries"
+    x-axis ["Sep 2025", "Oct 2025", "Dec 2025", "Jan 2026", "Feb 2026"]
+    y-axis "Entries" 0 --> 15
+    bar [13, 10, 7, 13, 3]
+```
+
+## ⭐ Learning Performance
+
+```mermaid
+pie showData
+    title Learning Ratings
+    "9/10 Rating" : 41
+    "8/10 Rating" : 9
+```
 
 ## 📚 Topics Covered
 
@@ -113,7 +142,8 @@ My next learning goals include:
 > Consistency matters more than speed. Every concept I learn and every program I implement brings me one step closer to becoming a better developer.
 
 This repository will continue to grow as I learn, practice, build, and improve.
--Haaritha S
+
+---
 
 **Thank you for visiting my repository!** ⭐
 
