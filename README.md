@@ -42,15 +42,6 @@ xychart-beta
     bar [13, 10, 7, 13, 3]
 ```
 
-## ⭐ Learning Performance
-
-```mermaid
-pie showData
-    title Learning Ratings
-    "9/10 Rating" : 41
-    "8/10 Rating" : 9
-```
-
 ## 📚 Topics Covered
 
 ### ☕ Core Java
